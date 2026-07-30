@@ -1,0 +1,46 @@
+{
+  "id": "lunar-time",
+  "name": "公历农历·节日·计时",
+  "type": "农历工具",
+  "version": "v1.0",
+  "desc": "纯沙盒可用的公历农历·节日·计时扩展（无需勾选非沙盒），提供公历/农历日期与文本、干支生肖、年/月天数、今天公历/农历/所有节日与节日判断、距离节日/公历节日/农历节日天数、多编号计时器与倒计时、季度与季度相关天数等 37 个积木。加载后会在编辑器代码栏注入一个 B站「关注我」按钮。",
+  "tags": [
+    "dhdbvcg扩展库",
+    "农历"
+  ],
+  "author": "dhdbvcg",
+  "authorUrl": "https://space.bilibili.com/3546601981217732",
+  "accent": "#6C5CE7",
+  "accentBg": "rgba(108,92,231,0.14)",
+  "jsFile": "lunar-time.js",
+  "helpFile": "lunar-time-帮助.html",
+  "name_i18n": {
+    "zh": "公历农历·节日·计时",
+    "en": "Gregorian/Lunar Calendar · Festivals · Timing",
+    "ja": "西暦・旧暦・祝日・タイマー",
+    "ko": "양력·음력·명절·타이머",
+    "fr": "Calendrier grégorien/lunaire · Fêtes · Chronométrage",
+    "es": "Calendario gregoriano/lunar · Festivos · Cronometraje",
+    "de": "Gregorianischer/Chinesischer Mondkalender · Feiertage · Zeitmessung",
+    "ru": "Григорианский/Лунный календарь · Праздники · Тайминг",
+    "zh-TW": "公曆農曆·節日·計時",
+    "zh-HK": "公曆農曆·節日·計時",
+    "zh-CN-trad": "公曆農曆·節日·計時",
+    "zh-MO": "公曆農曆·節日·計時"
+  },
+  "desc_i18n": {
+    "zh": "纯沙盒可用的公历农历·节日·计时扩展（无需勾选非沙盒），提供公历/农历日期与文本、干支生肖、年/月天数、今天公历/农历/所有节日与节日判断、距离节日/公历节日/农历节日天数、多编号计时器与倒计时、季度与季度相关天数等 37 个积木。加载后会在编辑器代码栏注入一个 B站「关注我」按钮。",
+    "en": "A purely sandboxed Gregorian/Lunar calendar, festivals, and timing extension (no need to enable unsandboxed), providing 37 blocks including Gregorian/Lunar dates and text, heavenly stems & earthly branches / zodiac, days in year/month, today's Gregorian/Lunar/all festivals and festival detection, days until festival/Gregorian festival/Lunar festival, multiple numbered timers and countdowns, quarters and quarter-related days. Loading it injects a Bilibili \"Follow me\" button into the editor's code area.",
+    "ja": "純サンドボックスで利用可能な西暦・旧暦・祝日・タイマー拡張（非サンドボックスを有効にする必要なし）で、西暦/旧暦の日付とテキスト、干支、年/月の日数、今日の西暦/旧暦/すべての祝日と祝日判定、祝日までの日数/西暦祝日/旧暦祝日の日数、複数番号のタイマーとカウントダウン、四半期と四半期関連の日数など 37 個のブロックを提供します。読み込むとエディタのコード欄に Bilibili の「フォロー」ボタンが挿入されます。",
+    "ko": "순수 샌드박스에서 사용 가능한 양력·음력·명절·타이머 확장(비샌드박스 활성화 불필요)으로, 양력/음력 날짜와 텍스트, 간지·십이지, 연/월 일수, 오늘 양력/음력/모든 명절 및 명절 판별, 명절까지 일수/양력 명절/음력 명절 일수, 다중 번호 타이머와 카운트다운, 분기 및 분기 관련 일수 등 37개의 블록을 제공합니다. 로드하면 편집기 코드 창에 Bilibili \"팔로우\" 버튼이 삽입됩니다.",
+    "fr": "Une extension purement sandboxed de calendrier grégorien/lunaire, fêtes et chronométrage (aucun besoin d'activer le mode non sandbox), fournissant 37 blocs incluant dates et texte grégorien/lunaire, troncs célestes et branches terrestres / zodiaque, jours dans l'année/mois, fêtes grégoriennes/lunaires/toutes les fêtes du jour et détection de fête, jours jusqu'à la fête/fête grégorienne/fête lunaire, plusieurs minuteurs numérotés et comptes à rebours, trimestres et jours liés aux trimestres. Le chargement injecte un bouton Bilibili « Suivez-moi » dans la zone de code de l'éditeur.",
+    "es": "Una extensión puramente sandbox de calendario gregoriano/lunar, festivos y cronometraje (sin necesidad de habilitar el modo no aislado), que proporciona 37 bloques que incluyen fechas y texto gregoriano/lunar, tallos celestes y ramas terrestres / zodiaco, días del año/mes, los festivos gregoriano/lunar/todos de hoy y detección de festivos, días hasta el festivo/festivo gregoriano/festivo lunar, varios temporizadores numerados y cuentas regresivas, trimestres y días relacionados con el trimestre. Al cargarla se inyecta un botón de Bilibili « Sígueme » en el área de código del editor.",
+    "de": "Eine rein sandboxed verfügbare Erweiterung für gregorianischen/chinesischen Mondkalender, Feiertage und Zeitmessung (kein nicht sandboxed nötig), die 37 Blöcke bietet, darunter gregorianische/lunare Daten und Text, Himmelsstämme & Erdzweige / Tierkreiszeichen, Tage im Jahr/Monat, heutiges Gregorianisches/Lunares/alle Feste und Fest-erkennung, Tage bis zum Fest/gregorianisches Fest/lunares Fest, mehrere nummerierte Timer und Countdowns, Quartale und quartalsbezogene Tage. Beim Laden wird in den Code-Bereich des Editors ein Bilibili-Button „Folge mir“ eingefügt.",
+    "ru": "Полностью песочное расширение григорианского/лунного календаря, праздников и тайминга (без необходимости включать непесочный режим), предоставляющее 37 блоков, включая григорианские/лунные даты и текст, небесные столпы и земные ветви / зодиак, дни в году/месяце, сегодняшние григорианские/лунные/все праздники и определение праздника, дни до праздника/григорианского праздника/лунного праздника, несколько пронумерованных таймеров и обратных отсчётов, кварталы и связанные с ними дни. При загрузке в область кода редактора внедряется кнопка Bilibili «Подпишитесь на меня».",
+    "zh-TW": "純沙盒可用的公曆農曆·節日·計時擴展（無需勾選非沙盒），提供公曆/農曆日期與文本、干支生肖、年/月天數、今天公曆/農曆/所有節日與節日判斷、距離節日/公曆節日/農曆節日天數、多編號計時器與倒計時、季度與季度相關天數等 37 個積木。加載後會在編輯器代碼欄注入一個 B站「關注我」按鈕。",
+    "zh-HK": "純沙盒可用的公曆農曆·節日·計時擴展（無需勾選非沙盒），提供公曆/農曆日期與文本、干支生肖、年/月天數、今天公曆/農曆/所有節日與節日判斷、距離節日/公曆節日/農曆節日天數、多編號計時器與倒計時、季度與季度相關天數等 37 個積木。加載後會在編輯器代碼欄注入一個 B站「關注我」按鈕。",
+    "zh-CN-trad": "純沙盒可用的公曆農曆·節日·計時擴展（無需勾選非沙盒），提供公曆/農曆日期與文本、干支生肖、年/月天數、今天公曆/農曆/所有節日與節日判斷、距離節日/公曆節日/農曆節日天數、多編號計時器與倒計時、季度與季度相關天數等 37 個積木。加載後會在編輯器代碼欄注入一個 B站「關注我」按鈕。",
+    "zh-MO": "純沙盒可用的公曆農曆·節日·計時擴展（無需勾選非沙盒），提供公曆/農曆日期與文本、干支生肖、年/月天數、今天公曆/農曆/所有節日與節日判斷、距離節日/公曆節日/農曆節日天數、多編號計時器與倒計時、季度與季度相關天數等 37 個積木。加載後會在編輯器代碼欄注入一個 B站「關注我」按鈕。"
+  },
+  "updated": "2026-07-28"
+}

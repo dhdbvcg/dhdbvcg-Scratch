@@ -1,0 +1,46 @@
+{
+  "id": "evalplus",
+  "name": "EvalPlus 增强求值（汉化版）",
+  "type": "编程求值",
+  "version": "v1.0",
+  "desc": "更好地执行 JavaScript（外加 DOM 操作）的 TurboWarp 扩展汉化版。提供命令 / 布尔 / 报告三类无限制求值积木、字符过滤求值积木，以及启用 / 禁用开关；并支持按 ID 获取元素、增删脚本 / 样式标签等 DOM 操作。需在非沙盒模式下运行。",
+  "tags": [
+    "Mistium扩展库",
+    "求值"
+  ],
+  "author": "Mistium",
+  "authorUrl": "https://extensions.mistium.com",
+  "accent": "#795595",
+  "accentBg": "rgba(121,85,149,0.14)",
+  "jsFile": "EvalPlus.js",
+  "helpFile": "EvalPlus-帮助.html",
+  "name_i18n": {
+    "zh": "EvalPlus 增强求值（汉化版）",
+    "en": "EvalPlus Enhanced Evaluation (Localized)",
+    "ja": "EvalPlus 拡張評価（日本語版）",
+    "ko": "EvalPlus 향상된 평가 (현지화판)",
+    "fr": "EvalPlus Évaluation améliorée (localisée)",
+    "es": "EvalPlus Evaluación mejorada (localizada)",
+    "de": "EvalPlus Erweiterte Auswertung (lokalisiert)",
+    "ru": "EvalPlus Расширенное вычисление (локализованная версия)",
+    "zh-TW": "EvalPlus 增強求值（漢化版）",
+    "zh-HK": "EvalPlus 增強求值（漢化版）",
+    "zh-CN-trad": "EvalPlus 增強求值（漢化版）",
+    "zh-MO": "EvalPlus 增強求值（漢化版）"
+  },
+  "desc_i18n": {
+    "zh": "更好地执行 JavaScript（外加 DOM 操作）的 TurboWarp 扩展汉化版。提供命令 / 布尔 / 报告三类无限制求值积木、字符过滤求值积木，以及启用 / 禁用开关；并支持按 ID 获取元素、增删脚本 / 样式标签等 DOM 操作。需在非沙盒模式下运行。",
+    "en": "A localized version of the TurboWarp extension for better execution of JavaScript (plus DOM operations). Provides unrestricted evaluation blocks in three types—command / boolean / reporter, character-filtered evaluation blocks, and an enable / disable switch; also supports DOM operations such as getting elements by ID and adding/removing script / style tags. Must run in unsandboxed mode.",
+    "ja": "JavaScript（および DOM 操作）をより良く実行するための TurboWarp 拡張の日本語版です。コマンド / ブール / レポーターの 3 種類の無制限評価ブロック、文字フィルタ評価ブロック、有効 / 無効スイッチを提供し、ID による要素取得、スクリプト / スタイルタグの追加・削除などの DOM 操作にも対応します。非サンドボックスモードで実行する必要があります。",
+    "ko": "JavaScript(및 DOM 작업)을 더 잘 실행하기 위한 TurboWarp 확장의 현지화판입니다. 명령 / 부울 / 리포터 3종의 무제한 평가 블록, 문자 필터 평가 블록, 활성화 / 비활성화 스위치를 제공하며, ID로 요소 가져오기, 스크립트 / 스타일 태그 추가·제거 등의 DOM 작업을 지원합니다. 비샌드박스 모드에서 실행해야 합니다.",
+    "fr": "Une version localisée de l'extension TurboWarp pour mieux exécuter JavaScript (ainsi que des opérations DOM). Fournit des blocs d'évaluation sans restriction de trois types — commande / booléen / rapporteur, des blocs d'évaluation avec filtrage de caractères, et un interrupteur activer / désactiver ; prend également en charge les opérations DOM telles que l'obtention d'éléments par ID et l'ajout/suppression de balises script / style. Doit s'exécuter en mode non sandbox.",
+    "es": "Una versión localizada de la extensión de TurboWarp para ejecutar mejor JavaScript (además de operaciones DOM). Proporciona bloques de evaluación sin restricciones de tres tipos — comando / booleano / informe, bloques de evaluación con filtrado de caracteres, y un interruptor activar / desactivar; también admite operaciones DOM como obtener elementos por ID y agregar/eliminar etiquetas script / style. Debe ejecutarse en modo no aislado.",
+    "de": "Eine lokalisierten Version der TurboWarp-Erweiterung zur besseren Ausführung von JavaScript (samt DOM-Operationen). Bietet uneingeschränkte Auswertungsblöcke in drei Typen — Befehl / Wahrheitswert / Bericht, zeichengefilterte Auswertungsblöcke sowie einen Aktivieren / Deaktivieren-Schalter; unterstützt zudem DOM-Operationen wie das Abrufen von Elementen per ID und das Hinzufügen/Entfernen von script- / style-Tags. Muss im nicht sandboxed-Modus ausgeführt werden.",
+    "ru": "Локализованная версия расширения TurboWarp для более качественного выполнения JavaScript (а также операций с DOM). Предоставляет неограниченные блоки вычисления трёх типов — команда / логический / отчёт, блоки вычисления с фильтрацией символов и переключатель включить / отключить; также поддерживает DOM-операции, такие как получение элементов по ID и добавление/удаление тегов script / style. Должно запускаться в непесочном режиме.",
+    "zh-TW": "更好地執行 JavaScript（外加 DOM 操作）的 TurboWarp 擴展漢化版。提供命令 / 布爾 / 報告三類無限制求值積木、字符過濾求值積木，以及啟用 / 禁用開關；並支持按 ID 獲取元素、增刪腳本 / 樣式標籤等 DOM 操作。需在非沙盒模式下運行。",
+    "zh-HK": "更好地執行 JavaScript（外加 DOM 操作）的 TurboWarp 擴展漢化版。提供命令 / 布爾 / 報告三類無限制求值積木、字符過濾求值積木，以及啓用 / 禁用開關；並支持按 ID 獲取元素、增刪腳本 / 樣式標籤等 DOM 操作。需在非沙盒模式下運行。",
+    "zh-CN-trad": "更好地執行 JavaScript（外加 DOM 操作）的 TurboWarp 擴展漢化版。提供命令 / 布爾 / 報告三類無限制求值積木、字符過濾求值積木，以及啓用 / 禁用開關；並支持按 ID 獲取元素、增刪腳本 / 樣式標籤等 DOM 操作。需在非沙盒模式下運行。",
+    "zh-MO": "更好地執行 JavaScript（外加 DOM 操作）的 TurboWarp 擴展漢化版。提供命令 / 布爾 / 報告三類無限制求值積木、字符過濾求值積木，以及啓用 / 禁用開關；並支持按 ID 獲取元素、增刪腳本 / 樣式標籤等 DOM 操作。需在非沙盒模式下運行。"
+  },
+  "updated": "2026-07-28"
+}

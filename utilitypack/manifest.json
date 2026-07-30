@@ -1,0 +1,46 @@
+{
+  "id": "utilitypack",
+  "name": "实用积木合集",
+  "type": "实用积木",
+  "version": "v1.0",
+  "desc": "TurboWarp 通用实用积木合集：循环控制、数学运算、文本工具、逻辑流程四大类。必须由「非沙盒」加载。",
+  "tags": [
+    "dhdbvcg扩展库",
+    "循环控制"
+  ],
+  "author": "dhdbvcg",
+  "authorUrl": "https://space.bilibili.com/3546601981217732",
+  "accent": "#4C97FF",
+  "accentBg": "rgba(76,151,255,0.14)",
+  "jsFile": "loopcontrol.js",
+  "helpFile": "utilitypack-帮助.html",
+  "name_i18n": {
+    "zh": "实用积木合集",
+    "en": "Utility Blocks Collection",
+    "ja": "ユーティリティブロック集",
+    "ko": "유틸리티 블록 모음",
+    "fr": "Collection de blocs utilitaires",
+    "es": "Colección de bloques de utilidad",
+    "de": "Sammlung nützlicher Blöcke",
+    "ru": "Подборка полезных блоков",
+    "zh-TW": "實用積木合集",
+    "zh-HK": "實用積木合集",
+    "zh-CN-trad": "實用積木合集",
+    "zh-MO": "實用積木合集"
+  },
+  "desc_i18n": {
+    "zh": "TurboWarp 通用实用积木合集：循环控制、数学运算、文本工具、逻辑流程四大类。必须由「非沙盒」加载。",
+    "en": "A general-purpose TurboWarp utility blocks collection: four categories — loop control, math operations, text tools, and logic flow. Must be loaded in \"unsandboxed\" mode.",
+    "ja": "TurboWarp の汎用ユーティリティブロック集：ループ制御、数学演算、テキストツール、ロジックフローの 4 カテゴリ。 「非サンドボックス」で読み込む必要があります。",
+    "ko": "TurboWarp 범용 유틸리티 블록 모음: 루프 제어, 수학 연산, 텍스트 도구, 논리 흐름의 4가지 범주. \"비샌드박스\"로 로드해야 합니다.",
+    "fr": "Une collection de blocs utilitaires polyvalents pour TurboWarp : quatre catégories — contrôle de boucle, opérations mathématiques, outils texte et flux logique. Doit être chargée en mode « non sandbox ».",
+    "es": "Una colección de bloques de utilidad generales de TurboWarp: cuatro categorías — control de bucles, operaciones matemáticas, herramientas de texto y flujo lógico. Debe cargarse en modo « no aislado ».",
+    "de": "Eine universelle TurboWarp-Sammlung nützlicher Blöcke: vier Kategorien — Schleifensteuerung, mathematische Operationen, Textwerkzeuge und Logikfluss. Muss im «nicht sandboxed»-Modus geladen werden.",
+    "ru": "Универсальная подборка полезных блоков TurboWarp: четыре категории — управление циклами, математические операции, текстовые инструменты и логический поток. Должна загружаться в режиме «непесочный».",
+    "zh-TW": "TurboWarp 通用實用積木合集：循環控制、數學運算、文本工具、邏輯流程四大類。必須由「非沙盒」加載。",
+    "zh-HK": "TurboWarp 通用實用積木合集：循環控制、數學運算、文本工具、邏輯流程四大類。必須由「非沙盒」加載。",
+    "zh-CN-trad": "TurboWarp 通用實用積木合集：循環控制、數學運算、文本工具、邏輯流程四大類。必須由「非沙盒」加載。",
+    "zh-MO": "TurboWarp 通用實用積木合集：循環控制、數學運算、文本工具、邏輯流程四大類。必須由「非沙盒」加載。"
+  },
+  "updated": "2026-07-28"
+}

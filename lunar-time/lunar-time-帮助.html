@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="/manifest.webmanifest?v=2026072906">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="favicon.ico?v=2026072906">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="lunar.title">📅 公历农历·节日·计时 使用说明</title>
+  <link rel="stylesheet" href="settings.css?v=2026072906">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(160deg, #1a0f33 0%, #2d1b5b 40%, #3b2a76 100%);
+    color: #ece8f5; line-height: 1.7; min-height: 100vh; padding: 30px 16px 80px;
+  }
+  a.back { display: inline-flex; align-items: center; gap: 5px; color: #b9a8f0; text-decoration: none;
+    font-size: 13px; font-weight: 600; margin-bottom: 24px; padding: 6px 14px; border-radius: 8px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); }
+  a.back:hover { background: rgba(255,255,255,0.14); }
+  .wrap { max-width: 900px; margin: 0 auto; }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px; }
+  .sub { opacity: 0.6; font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 20px; font-weight: 700; margin: 34px 0 14px; padding-left: 12px;
+    border-left: 4px solid #6C5CE7; }
+  h3 { font-size: 15px; font-weight: 700; margin: 18px 0 8px; color: #c9bcff; }
+  p, li { font-size: 14px; opacity: 0.9; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  .box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
+  .warn { border-color: rgba(241,196,15,0.4); background: rgba(241,196,15,0.08); }
+  .warn .tag { color: #f1c40f; font-weight: 700; }
+  .ok { border-color: rgba(46,204,113,0.4); background: rgba(46,204,113,0.08); }
+  .step { font-weight: 700; color: #b9a8f0; }
+  pre { background: #120a24; border: 1px solid rgba(255,255,255,0.1); border-radius: 10px;
+    padding: 14px 16px; font-size: 12.5px; line-height: 1.6; overflow-x: auto;
+    font-family: 'Consolas','Menlo',monospace; color: #ddd0ff; margin: 10px 0; white-space: pre; }
+  .chip { display: inline-block; background: rgba(108,92,231,0.18); border: 1px solid rgba(108,92,231,0.35);
+    color: #c9bcff; font-size: 12px; padding: 3px 10px; border-radius: 20px; margin: 3px 4px 3px 0; }
+  .grp { display: flex; flex-wrap: wrap; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  th { color: #c9bcff; font-weight: 700; }
+  td.code { font-family: 'Consolas','Menlo',monospace; color: #ddd0ff; white-space: nowrap; }
+  .mini { font-size: 12px; opacity: 0.65; }
+  .fest { display: flex; flex-wrap: wrap; gap: 6px; }
+  .fest span { font-size: 12px; padding: 3px 9px; border-radius: 8px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); }
+  .fest .l { color: #ffd9a0; }
+
+  @media (max-width: 640px) {
+    body { padding: 22px 12px 60px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 18px; }
+    pre { font-size: 11.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aclass="back" href="extensions/dhdbvcgextensions/" data-i18n="lunar.1">← 返回扩展库</a>
+
+  <h1 data-i18n="lunar.h1">📅 公历农历·节日·计时 使用说明</h1>
+  <divclass="sub" data-i18n="lunar.2">TurboWarp 扩展 · id: lunarTime · 纯沙盒可用（无需勾选「非沙盒」）· 共 37 个积木</div>
+
+  <!-- ============ 加载方式 ============ -->
+  <h2 data-i18n="lunar.3">一、加载方式</h2>
+  <div class="box ok">
+    <p data-i18n="lunar.4" data-i18n-html="1"><span class="step">方式 1（最稳，推荐）</span>：打开 TurboWarp 编辑器 → 添加扩展 → 自定义扩展 → 选「粘贴代码」→ 粘入 <code>lunar-time.js</code> 全部内容 → 直接加载即可（<b>本扩展为纯沙盒，无需勾选 “Run extension without sandbox”</b>）。</p>
+    <pstyle="margin-top:8px" data-i18n="lunar.5" data-i18n-html="1"><span class="step">方式 2（URL）</span>：在浏览器打开<br><code>https://turbowarp.org/editor?extension=https://你的域名/lunar-time.js</code><br>同样可直接加载。</p>
+  </div>
+  <div class="box">
+    <p data-i18n="lunar.6" data-i18n-html="1">本扩展<b>不联网、不读写本地文件、不调用任何受限 API</b>，标准沙盒即可运行，兼容性最好、最安全。</p>
+    <pstyle="margin-top:8px" data-i18n="lunar.7" data-i18n-html="1"><b>关于「关注我」按钮</b>：扩展注册成功后，会在编辑器的「代码」标签页自动注入一个 <code>★ 关注我(B站)</code> 按钮，指向 <code>https://space.bilibili.com/3546601981217732</code>。 在隔离上下文 / 严格沙盒下该按钮可能不显示，<b>不影响任何积木功能</b>。</p>
+  </div>
+
+  <!-- ============ 功能概览 ============ -->
+  <h2 data-i18n="lunar.8">二、37 个积木一览</h2>
+  <p data-i18n="lunar.9" data-i18n-html="1">扩展按用途分七组，下面列出每个积木的返回内容（均为<b>实时</b>值，随系统时间变化）：</p>
+
+  <h3 data-i18n="lunar.10">① 公历时间（6）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.11">公历年</span>
+    <spanclass="chip" data-i18n="lunar.12">公历月</span>
+    <spanclass="chip" data-i18n="lunar.13">公历日</span>
+    <spanclass="chip" data-i18n="lunar.14">公历日期文本</span>
+    <spanclass="chip" data-i18n="lunar.15">星期</span>
+    <spanclass="chip" data-i18n="lunar.16">星期(数字 1-7)</span>
+  </div>
+
+  <h3 data-i18n="lunar.17">② 年 / 月天数（4）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.18">当前年份有几天</span>
+    <spanclass="chip" data-i18n="lunar.19">输入年份 [YEAR] 有几天</span>
+    <spanclass="chip" data-i18n="lunar.20">当前月份有几天</span>
+    <spanclass="chip" data-i18n="lunar.21">输入月份 [MONTH] 有几天</span>
+  </div>
+
+  <h3 data-i18n="lunar.22">③ 农历时间（8）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.23">农历年</span>
+    <spanclass="chip" data-i18n="lunar.24">农历月</span>
+    <spanclass="chip" data-i18n="lunar.25">农历日</span>
+    <spanclass="chip" data-i18n="lunar.26">农历干支</span>
+    <spanclass="chip" data-i18n="lunar.27">农历生肖</span>
+    <spanclass="chip" data-i18n="lunar.28">农历月文本</span>
+    <spanclass="chip" data-i18n="lunar.29">农历日文本</span>
+    <spanclass="chip" data-i18n="lunar.30">农历日期文本</span>
+  </div>
+
+  <h3 data-i18n="lunar.31">④ 节日判断（4）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.32">今天公历节日</span>
+    <spanclass="chip" data-i18n="lunar.33">今天农历节日</span>
+    <spanclass="chip" data-i18n="lunar.34">今天所有节日</span>
+    <spanclass="chip" data-i18n="lunar.35">今天是节日吗</span>
+  </div>
+
+  <h3 data-i18n="lunar.36">⑤ 距离节日（3）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.37">距离公历 [MONTH] 月 [DAY] 日还有几天</span>
+    <spanclass="chip" data-i18n="lunar.38">距离农历 [LMONTH] 月 [LDAY] 日还有几天</span>
+    <spanclass="chip" data-i18n="lunar.39">距离 [FEST] 还有几天</span>
+  </div>
+
+  <h3 data-i18n="lunar.40">⑥ 计时器 / 倒计时（7，按编号区分多个独立实例）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.41">开始计算(编号 [ID])</span>
+    <spanclass="chip" data-i18n="lunar.42">编号 [ID] 已计时(秒)</span>
+    <spanclass="chip" data-i18n="lunar.43">编号 [ID] 计时归零</span>
+    <spanclass="chip" data-i18n="lunar.44">开始倒计时(编号 [ID]) [SEC] 秒</span>
+    <spanclass="chip" data-i18n="lunar.45">编号 [ID] 倒计时剩余(秒)</span>
+    <spanclass="chip" data-i18n="lunar.46">编号 [ID] 倒计时结束了吗</span>
+    <spanclass="chip" data-i18n="lunar.47">编号 [ID] 倒计时总时长(秒)</span>
+  </div>
+
+  <h3 data-i18n="lunar.48">⑦ 季度（5）</h3>
+  <div class="grp">
+    <spanclass="chip" data-i18n="lunar.49">当前季度</span>
+    <spanclass="chip" data-i18n="lunar.50">当前季度名称</span>
+    <spanclass="chip" data-i18n="lunar.51">距离下个季度还有几天</span>
+    <spanclass="chip" data-i18n="lunar.52">本季度剩余天数</span>
+    <spanclass="chip" data-i18n="lunar.53">距离第 [Q] 季度还有几天</span>
+  </div>
+
+  <!-- ============ 详细 ============ -->
+  <h2 data-i18n="lunar.54">三、积木详解</h2>
+  <table>
+    <tr><th data-i18n="lunar.55">积木</th><th data-i18n="lunar.56">返回示例 / 说明</th></tr>
+    <tr><td class="code">公历日期文本</td><td data-i18n="lunar.57" data-i18n-html="1">如 <code>2026年7月28日</code></td></tr>
+    <tr><td class="code">星期 / 星期(数字 1-7)</td><td data-i18n="lunar.58" data-i18n-html="1">前者如 <code>星期二</code>，后者周一=1…周日=7</td></tr>
+    <tr><td class="code">输入年份 [YEAR] 有几天</td><td data-i18n="lunar.59">闰年 366 / 平年 365</td></tr>
+    <tr><td class="code">输入月份 [MONTH] 有几天</td><td data-i18n="lunar.60">如 2 月返回 28 或 29</td></tr>
+    <tr><td class="code">农历干支 / 农历生肖</td><td data-i18n="lunar.61" data-i18n-html="1">如 <code>丙午</code> / <code>马</code></td></tr>
+    <tr><td class="code">农历月文本 / 农历日文本 / 农历日期文本</td><td data-i18n="lunar.62" data-i18n-html="1">如 <code>正月</code> / <code>初一</code> / <code>丙午年 正月 初一</code></td></tr>
+    <tr><td class="code">今天公历节日 / 今天农历节日 / 今天所有节日</td><td data-i18n="lunar.63" data-i18n-html="1">返回当天对应节日名；无则空。多个节日用分隔符（如 <code>、</code>）连起来</td></tr>
+    <tr><td class="code">今天是节日吗</td><td data-i18n="lunar.64">布尔，今天任意节日 = 真</td></tr>
+    <tr><td class="code">距离 [FEST] 还有几天</td><td data-i18n="lunar.65">下拉选节日（见下方清单），当天 = 0</td></tr>
+    <tr><td class="code">距离公历 [MONTH] 月 [DAY] 日还有几天</td><td data-i18n="lunar.66">输入公历月日，返回距今天数</td></tr>
+    <tr><td class="code">距离农历 [LMONTH] 月 [LDAY] 日还有几天</td><td data-i18n="lunar.67">输入农历月日，返回距今天数</td></tr>
+    <tr><td class="code">开始计算(编号 [ID]) / 编号 [ID] 已计时(秒) / 编号 [ID] 计时归零</td><td data-i18n="lunar.68">秒表：记录起点 → 返回经过秒数（浮点）→ 清零。不同 [ID] 互不影响</td></tr>
+    <tr><td class="code">开始倒计时(编号 [ID]) [SEC] 秒 / 编号 [ID] 倒计时剩余(秒) / 编号 [ID] 倒计时结束了吗 / 编号 [ID] 倒计时总时长(秒)</td><td data-i18n="lunar.69">倒计时：设定总秒数 → 剩余秒数 → 是否结束(布尔) → 总时长。不同 [ID] 可同时跑多个</td></tr>
+    <tr><td class="code">当前季度 / 当前季度名称</td><td data-i18n="lunar.70" data-i18n-html="1">如 <code>3</code> / <code>第三季度</code></td></tr>
+    <tr><td class="code">距离下个季度还有几天 / 本季度剩余天数</td><td data-i18n="lunar.71">相对当前季度的天数</td></tr>
+    <tr><td class="code">距离第 [Q] 季度还有几天</td><td data-i18n="lunar.72">输入目标季度(1-4)</td></tr>
+  </table>
+
+  <!-- ============ 节日清单 ============ -->
+  <h2 data-i18n="lunar.73">四、内置节日清单</h2>
+  <p data-i18n="lunar.74">「距离 [FEST] 还有几天」下拉与「今天…节日」覆盖以下节日：</p>
+  <h3 data-i18n="lunar.75">公历节日（13）</h3>
+  <div class="fest">
+    <span data-i18n="lunar.76">元旦 1/1</span><span data-i18n="lunar.77">情人节 2/14</span><span data-i18n="lunar.78">妇女节 3/8</span><span data-i18n="lunar.79">植树节 3/12</span>
+    <span data-i18n="lunar.80">劳动节 5/1</span><span data-i18n="lunar.81">青年节 5/4</span><span data-i18n="lunar.82">儿童节 6/1</span><span data-i18n="lunar.83">建党节 7/1</span>
+    <span data-i18n="lunar.84">建军节 8/1</span><span data-i18n="lunar.85">教师节 9/10</span><span data-i18n="lunar.86">国庆节 10/1</span><span data-i18n="lunar.87">平安夜 12/24</span><span data-i18n="lunar.88">圣诞节 12/25</span>
+  </div>
+  <h3 data-i18n="lunar.89">农历节日（11，按当年真实日期换算）</h3>
+  <div class="fest">
+    <spanclass="l" data-i18n="lunar.90">春节 正月初一</span><spanclass="l" data-i18n="lunar.91">元宵节 正月十五</span><spanclass="l" data-i18n="lunar.92">龙抬头 二月初二</span>
+    <spanclass="l" data-i18n="lunar.93">端午节 五月初五</span><spanclass="l" data-i18n="lunar.94">七夕节 七月初七</span><spanclass="l" data-i18n="lunar.95">中元节 七月十五</span>
+    <spanclass="l" data-i18n="lunar.96">中秋节 八月十五</span><spanclass="l" data-i18n="lunar.97">重阳节 九月初九</span><spanclass="l" data-i18n="lunar.98">腊八节 腊月初八</span>
+    <spanclass="l" data-i18n="lunar.99">小年 腊月廿三</span><spanclass="l" data-i18n="lunar.100">除夕 腊月最后一天</span>
+  </div>
+
+  <!-- ============ 示例 ============ -->
+  <h2 data-i18n="lunar.101">五、示例</h2>
+
+  <h3 data-i18n="lunar.102">示例 1：在舞台上播报今天的农历</h3>
+  <pre>当绿旗被点击
+说 (农历日期文本)
+  // 如：「丙午年 正月 初一」</pre>
+
+  <h3 data-i18n="lunar.103">示例 2：今天是什么节日</h3>
+  <pre>当绿旗被点击
+说 (连接 [今天是：] (今天所有节日))
+  // 无节日时为空；除夕/春节等会按真实日期命中</pre>
+
+  <h3 data-i18n="lunar.104">示例 3：春节倒计时</h3>
+  <pre>当绿旗被点击
+说 (连接 [距离春节还有 ] (连接 (距离 [春节] 还有几天) [ 天]))
+  // 当天返回「距离春节还有 0 天」</pre>
+
+  <h3 data-i18n="lunar.105">示例 4：多编号倒计时（可同时跑多个）</h3>
+  <pre>当绿旗被点击
+开始倒计时(编号 [1]) [60] 秒
+开始倒计时(编号 [2]) [10] 秒
+重复执行
+  如果 &lt;编号 [1] 倒计时结束了吗&gt; 那么 说 [1号倒计时到！] 结束
+  如果 &lt;编号 [2] 倒计时结束了吗&gt; 那么 说 [2号倒计时到！] 结束
+  等待 (0.2) 秒
+结束</pre>
+
+  <h3 data-i18n="lunar.106">示例 5：多编号秒表</h3>
+  <pre>当绿旗被点击
+开始计算(编号 [1])
+重复执行
+  说 (编号 [1] 已计时(秒))
+  等待 (0.1) 秒
+结束</pre>
+
+  <h3 data-i18n="lunar.107">示例 6：季度提示</h3>
+  <pre>说 (连接 [本季度还剩 ] (连接 (本季度剩余天数) [ 天]))</pre>
+
+  <!-- ============ 常见问题 ============ -->
+  <h2 data-i18n="lunar.108">六、常见问题</h2>
+  <div class="box">
+    <p data-i18n="lunar.109" data-i18n-html="1"><b>Q：为什么「今天…节日」有时候是空的？</b><br> A：今天不是任何节日就返回空字符串——用 <code>&lt;今天是节日吗&gt;</code> 判断更稳妥。</p>
+    <pstyle="margin-top:10px" data-i18n="lunar.110" data-i18n-html="1"><b>Q：计时器 / 倒计时支持同时多个吗？</b><br> A：支持。靠积木里的 <code>[ID]</code> 编号区分，编号 1、2、3… 互不干扰，可同时跑多个秒表和倒计时。</p>
+    <pstyle="margin-top:10px" data-i18n="lunar.111" data-i18n-html="1"><b>Q：需要联网吗？需要勾「非沙盒」吗？</b><br> A：都不需要。纯本地计算 + 标准沙盒即可加载，最稳。</p>
+    <pstyle="margin-top:10px" data-i18n="lunar.112" data-i18n-html="1"><b>Q：「距离 [FEST] 还有几天」当天是 0 还是 1？</b><br> A：当天返回 0（含今天），方便做“今天就是节日”的判断。</p>
+    <pstyle="margin-top:10px" data-i18n="lunar.113" data-i18n-html="1"><b>Q：代码栏里的「关注我」按钮是什么？</b><br> A：这是扩展自带的 B站推广按钮，指向作者空间；沙盒隔离下可能不显示，不影响积木。</p>
+  </div>
+
+  <pclass="mini" style="margin-top:30px; text-align:center;" data-i18n="lunar.114">— 公历农历·节日·计时 · 纯沙盒扩展 · 共 37 积木 · 持续更新 —</p>
+</div>
+  <script src="settings.js?v=2026072911"></script>
+  <script src="lunar-i18n.js?v=2026072911"></script>
+
+</body>
+</html>

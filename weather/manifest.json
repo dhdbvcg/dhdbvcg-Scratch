@@ -1,0 +1,46 @@
+{
+  "id": "weather",
+  "name": "天气预报扩展",
+  "type": "天气工具",
+  "version": "v1.2.2",
+  "desc": "基于 Open-Meteo 免费 API，支持省市区镇层级地址解析与 9 级智能回退，提供实时天气、16 天预报、逐小时预报及多种便捷查询积木。",
+  "tags": [
+    "dhdbvcg扩展库",
+    "实时天气"
+  ],
+  "author": "dhdbvcg",
+  "authorUrl": "https://space.bilibili.com/3546601981217732",
+  "accent": "#3498db",
+  "accentBg": "rgba(52,152,219,0.14)",
+  "jsFile": "weather-forecast.js",
+  "helpFile": "weather-preview.html",
+  "name_i18n": {
+    "zh": "天气预报扩展",
+    "en": "Weather Forecast Extension",
+    "ja": "天気予報拡張",
+    "ko": "날씨 예보 확장",
+    "fr": "Extension de prévisions météo",
+    "es": "Extensión de pronóstico del tiempo",
+    "de": "Wettervorhersage-Erweiterung",
+    "ru": "Расширение прогноза погоды",
+    "zh-TW": "天氣預報擴展",
+    "zh-HK": "天氣預報擴展",
+    "zh-CN-trad": "天氣預報擴展",
+    "zh-MO": "天氣預報擴展"
+  },
+  "desc_i18n": {
+    "zh": "基于 Open-Meteo 免费 API，支持省市区镇层级地址解析与 9 级智能回退，提供实时天气、16 天预报、逐小时预报及多种便捷查询积木。",
+    "en": "Based on the free Open-Meteo API, supports address parsing at province/city/district/town levels with 9-level intelligent fallback, providing real-time weather, 16-day forecasts, hourly forecasts, and various convenient query blocks.",
+    "ja": "無料の Open-Meteo API をベースに、省/市/区/鎮レベルの住所解析と 9 段階のインテリジェントなフォールバックに対応し、リアルタイムの天気、16 日間予報、1 時間ごとの予報、およびさまざまな便利なクエリブロックを提供します。",
+    "ko": "무료 Open-Meteo API를 기반으로 하며, 성/시/구/진 단위의 주소 파싱과 9단계 지능형 폴백을 지원하고, 실시간 날씨, 16일 예보, 시간별 예보 및 다양한 편의 조회 블록을 제공합니다.",
+    "fr": "Basée sur l'API gratuite Open-Meteo, prend en charge l'analyse d'adresses au niveau province/ville/district/commune avec un repli intelligent à 9 niveaux, offrant la météo en temps réel, les prévisions sur 16 jours, les prévisions horaires et divers blocs de requête pratiques.",
+    "es": "Basada en la API gratuita de Open-Meteo, admite el análisis de direcciones a nivel de provincia/ciudad/distrito/municipio con respaldo inteligente de 9 niveles, y ofrece clima en tiempo real, pronóstico a 16 días, pronóstico por hora y varios bloques de consulta convenientes.",
+    "de": "Basierend auf der kostenlosen Open-Meteo-API unterstützt sie die Adressauflösung auf Provinz/Stadt/Bezirk/Gemeinde-Ebene mit 9-stufigem intelligenten Fallback und bietet Echtzeitwetter, 16-Tage-Vorhersage, stündliche Vorhersage sowie verschiedene praktische Abfrage-Blöcke.",
+    "ru": "На базе бесплатного API Open-Meteo поддерживает разбор адресов на уровне провинция/город/район/посёлок с интеллектуальным резервом из 9 уровней, предоставляя погоду в реальном времени, прогноз на 16 дней, почасовой прогноз и различные удобные блоки запросов.",
+    "zh-TW": "基於 Open-Meteo 免費 API，支持省市區鎮層級地址解析與 9 級智能回退，提供實時天氣、16 天預報、逐小時預報及多種便捷查詢積木。",
+    "zh-HK": "基於 Open-Meteo 免費 API，支持省市區鎮層級地址解析與 9 級智能回退，提供實時天氣、16 天預報、逐小時預報及多種便捷查詢積木。",
+    "zh-CN-trad": "基於 Open-Meteo 免費 API，支持省市區鎮層級地址解析與 9 級智能回退，提供實時天氣、16 天預報、逐小時預報及多種便捷查詢積木。",
+    "zh-MO": "基於 Open-Meteo 免費 API，支持省市區鎮層級地址解析與 9 級智能回退，提供實時天氣、16 天預報、逐小時預報及多種便捷查詢積木。"
+  },
+  "updated": "2026-07-28"
+}

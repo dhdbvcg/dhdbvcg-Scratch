@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="/manifest.webmanifest?v=2026072906">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="favicon.ico?v=2026072906">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="glm.title">🤖 智谱 GLM 对话 · 使用说明</title>
+  <link rel="stylesheet" href="settings.css?v=2026072906">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(160deg, #0d1b2a 0%, #1b3a5b 40%, #1a5276 100%);
+    color: #eaf2f8; min-height: 100vh; padding: 40px 20px 60px;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 16px; border-radius: 8px; text-decoration: none;
+    background: rgba(255,255,255,0.1); color: #fff;
+    border: 1px solid rgba(255,255,255,0.15); font-size: 13px; font-weight: 600;
+    transition: all .25s; margin-bottom: 26px;
+  }
+  .back:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+  h1 { font-size: 32px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px;
+    text-shadow: 0 2px 30px rgba(13,148,136,0.5); }
+  .sub { opacity: .65; font-size: 14px; margin-bottom: 30px; }
+  .card {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px; padding: 24px 26px; margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+  }
+  .card h2 { font-size: 18px; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; color: #5eead4; }
+  .card p, .card li { font-size: 14px; line-height: 1.8; opacity: .9; }
+  .card ul { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+  code, .mono {
+    font-family: 'Consolas','Menlo',monospace; background: rgba(0,0,0,0.3);
+    padding: 2px 7px; border-radius: 5px; font-size: 13px; color: #93e9d7;
+  }
+  .warn { border-left: 3px solid #f1c40f; background: rgba(241,196,15,0.08); }
+  .danger { border-left: 3px solid #e74c3c; background: rgba(231,76,60,0.08); }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+  th { color: #5eead4; font-weight: 700; }
+  td .blk { color: #93e9d7; font-family: 'Consolas','Menlo',monospace; }
+  .footer { text-align: center; opacity: .5; font-size: 12px; margin-top: 30px; }
+  a.inline { color: #5eead4; }
+
+  @media (max-width: 640px) {
+    body { padding: 24px 14px 40px; }
+    h1 { font-size: 26px; }
+    .card { padding: 18px 18px; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aclass="back" href="extensions/dhdbvcgextensions/" data-i18n="glm.1">← 返回扩展合集</a>
+
+  <h1 data-i18n="glm.h1">🤖 智谱 GLM 对话</h1>
+  <divclass="sub" data-i18n="glm.2">基于 GLM-4.7-Flash 的 TurboWarp 对话扩展 · 使用说明</div>
+
+  <div class="card">
+    <h2 data-i18n="glm.3">📌 简介</h2>
+    <p data-i18n="glm.4" data-i18n-html="1">这是一个 TurboWarp（Scratch mod）扩展，把你做的跑酷游戏接入智谱 AI 的免费大模型 <span class="mono">GLM-4.7-Flash</span>，让游戏里拥有内置 AI。扩展已<strong>内置默认 API Key</strong>，加载即可直接提问，无需手动配置。</p>
+  </div>
+
+  <div class="card warn">
+    <h2 data-i18n="glm.5">⚠️ 使用前必读</h2>
+    <ul>
+      <li data-i18n="glm.6" data-i18n-html="1"><strong>必须在非沙盒模式下运行</strong>：加载扩展时请勾选"在沙盒外运行"，否则会报错并无法联网。</li>
+      <li data-i18n="glm.7" data-i18n-html="1"><strong>API Key 已写进源码</strong>：方便开箱即用，但请勿把 <span class="mono">GLM-Chat.js</span> 公开分享或上传到公开仓库，以免 Key 被他人冒用。</li>
+      <li data-i18n="glm.8" data-i18n-html="1"><strong>免费档限制</strong>：约 <strong>1 个并发</strong>、约 5–10 次/分钟。高频循环调用可能触发限速，返回失败时用"获取最后错误"积木排查。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="glm.9">🚀 如何加载到 TurboWarp</h2>
+    <ul>
+      <li data-i18n="glm.10" data-i18n-html="1">打开 <a class="inline" href="https://turbowarp.org" target="_blank" rel="noopener">turbowarp.org</a> 编辑器。</li>
+      <li data-i18n="glm.11" data-i18n-html="1">右上角菜单 → <code>扩展</code> → 拖到页面底部点击"加载扩展"。</li>
+      <li data-i18n="glm.12" data-i18n-html="1">输入本文件地址（或选择本地 <span class="mono">GLM-Chat.js</span>），加载时<strong>勾选"在沙盒外运行"</strong>。</li>
+      <li data-i18n="glm.13">扩展出现后，直接拖出"向 GLM 提问 [问题]"等积木即可使用。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="glm.14">🧩 积木一览</h2>
+    <table>
+      <tr><th data-i18n="glm.15">积木</th><th data-i18n="glm.16">类型</th><th data-i18n="glm.17">说明</th></tr>
+      <tr><td class="blk">设置 API Key 为 [KEY]</td><td data-i18n="glm.18">命令</td><td data-i18n="glm.19">设置调用密钥（已内置默认，一般无需改动）。</td></tr>
+      <tr><td class="blk">设置系统提示词为 [PROMPT]</td><td data-i18n="glm.20">命令</td><td data-i18n="glm.21" data-i18n-html="1">设定 AI 的角色与行为，默认：<em>你一个由B站用户：dhdbvcg，用turbo warp（scratch）制作跑酷游戏的内置AI。</em></td></tr>
+      <tr><td class="blk">设置温度为 [T]</td><td data-i18n="glm.22">命令</td><td data-i18n="glm.23">控制回复随机性，0 更确定、1 更发散，默认 0.7。</td></tr>
+      <tr><td class="blk">设置最大回复长度为 [N]</td><td data-i18n="glm.24">命令</td><td data-i18n="glm.25">限制回复字数（token），默认 2048，越短生成越快。</td></tr>
+      <tr><td class="blk">设置请求超时时间为 [S] 秒</td><td data-i18n="glm.26">命令</td><td data-i18n="glm.27">网络超时阈值，默认 30 秒，超时即快速失败。</td></tr>
+      <tr><td class="blk">向 GLM 提问 [QUESTION]</td><td data-i18n="glm.28">报告</td><td data-i18n="glm.29">单轮提问，返回 AI 回复文本。</td></tr>
+      <tr><td class="blk">快速提问 [QUESTION]</td><td data-i18n="glm.30">报告</td><td data-i18n="glm.31">使用更短回复长度（512），体感更快，适合短答。</td></tr>
+      <tr><td class="blk">连续对话提问 [QUESTION]</td><td data-i18n="glm.32">报告</td><td data-i18n="glm.33">带上下文多轮对话，会记住之前内容。</td></tr>
+      <tr><td class="blk">清空对话历史</td><td data-i18n="glm.34">命令</td><td data-i18n="glm.35">重置多轮对话上下文。</td></tr>
+      <tr><td class="blk">清空最后错误</td><td data-i18n="glm.36">命令</td><td data-i18n="glm.37">清除"获取最后错误"的缓存。</td></tr>
+      <tr><td class="blk">获取最后错误</td><td data-i18n="glm.38">报告</td><td data-i18n="glm.39">返回最近一次失败原因，便于排查。</td></tr>
+      <tr><td class="blk">获取对话轮数</td><td data-i18n="glm.40">报告</td><td data-i18n="glm.41">返回当前连续对话已进行的轮数。</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="glm.42">⚡ 速度优化建议</h2>
+    <ul>
+      <li data-i18n="glm.43" data-i18n-html="1">短问答优先用 <span class="mono">快速提问</span> 积木，生成更快。</li>
+      <li data-i18n="glm.44" data-i18n-html="1">把 <span class="mono">最大回复长度</span> 调小（如 512/1024）可明显加快出字。</li>
+      <li data-i18n="glm.45" data-i18n-html="1">扩展已内置<strong>请求串行化</strong>，多句提问会依次执行，避免免费档 1 并发导致的 429 报错与重试延迟。</li>
+      <li data-i18n="glm.46" data-i18n-html="1">循环里调用时，适当加 <span class="mono">等待</span> 积木，避开每分钟频率上限。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="glm.47">💡 示例用法</h2>
+    <ul>
+      <li data-i18n="glm.48" data-i18n-html="1">绿旗点击时：<code>设置系统提示词为 [你是游戏里的向导]</code> → 循环里用 <code>向 GLM 提问 [玩家说的内容]</code> 驱动 NPC 对话。</li>
+      <li data-i18n="glm.49" data-i18n-html="1">跑酷游戏中：玩家碰到某个道具，调用 <code>快速提问 [给我一句鼓励的话]</code> 显示在对话框。</li>
+      <li data-i18n="glm.50" data-i18n-html="1">出错时：用 <code>获取最后错误</code> 显示在舞台上便于调试。</li>
+    </ul>
+  </div>
+
+  <div class="card danger">
+    <h2 data-i18n="glm.51">🔒 安全与隐私</h2>
+    <p data-i18n="glm.52" data-i18n-html="1">你发送给模型的问题会经由智谱 AI 服务器处理。内置 Key 仅用于个人调试；若担心泄露，可将其改回"运行时填 Key"模式（把 <span class="mono">DEFAULT_API_KEY</span> 置空，改用积木设置）。</p>
+  </div>
+
+  <divclass="footer" data-i18n="glm.53">本说明页为独立文件，与扩展合集画廊分离 · 由 dhdbvcg 的跑酷游戏项目使用</div>
+</div>
+  <script src="settings.js?v=2026072911"></script>
+  <script src="glm-i18n.js?v=2026072911"></script>
+
+</body>
+</html>

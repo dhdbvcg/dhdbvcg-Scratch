@@ -1,0 +1,46 @@
+{
+  "id": "glm-chat",
+  "name": "智谱 GLM 对话（GLM-4.7-Flash）",
+  "type": "AI 对话",
+  "version": "v1.0",
+  "desc": "接入智谱 AI 免费模型 GLM-4.7-Flash 的 TurboWarp 对话扩展，已内置默认 API Key，开箱即用。支持系统提示词、温度与最大回复长度设置，提供单轮提问与多轮连续对话积木。需在非沙盒模式下运行。",
+  "tags": [
+    "dhdbvcg扩展库",
+    "AI 对话"
+  ],
+  "author": "dhdbvcg",
+  "authorUrl": "https://space.bilibili.com/3546601981217732",
+  "accent": "#0d9488",
+  "accentBg": "rgba(13,148,136,0.14)",
+  "jsFile": "GLM-Chat.js",
+  "helpFile": "GLM-帮助.html",
+  "name_i18n": {
+    "zh": "智谱 GLM 对话（GLM-4.7-Flash）",
+    "en": "Zhipu GLM Chat (GLM-4.7-Flash)",
+    "ja": "智譜 GLM チャット（GLM-4.7-Flash）",
+    "ko": "Zhipu GLM 채팅 (GLM-4.7-Flash)",
+    "fr": "Chat Zhipu GLM (GLM-4.7-Flash)",
+    "es": "Chat Zhipu GLM (GLM-4.7-Flash)",
+    "de": "Zhipu GLM Chat (GLM-4.7-Flash)",
+    "ru": "Чат Zhipu GLM (GLM-4.7-Flash)",
+    "zh-TW": "智譜 GLM 對話（GLM-4.7-Flash）",
+    "zh-HK": "智譜 GLM 對話（GLM-4.7-Flash）",
+    "zh-CN-trad": "智譜 GLM 對話（GLM-4.7-Flash）",
+    "zh-MO": "智譜 GLM 對話（GLM-4.7-Flash）"
+  },
+  "desc_i18n": {
+    "zh": "接入智谱 AI 免费模型 GLM-4.7-Flash 的 TurboWarp 对话扩展，已内置默认 API Key，开箱即用。支持系统提示词、温度与最大回复长度设置，提供单轮提问与多轮连续对话积木。需在非沙盒模式下运行。",
+    "en": "A TurboWarp chat extension that connects to Zhipu AI's free model GLM-4.7-Flash, with a built-in default API Key for out-of-the-box use. Supports system prompt, temperature, and max response length settings, providing single-turn and multi-turn continuous conversation blocks. Must run in unsandboxed mode.",
+    "ja": "智譜 AI の無料モデル GLM-4.7-Flash に接続する TurboWarp チャット拡張で、デフォルトの API Key が組み込まれており、すぐに使えます。システムプロンプト、温度、最大応答長の設定をサポートし、1 回限りの質問と複数回連続対話のブロックを提供します。非サンドボックスモードで実行する必要があります。",
+    "ko": "Zhipu AI의 무료 모델 GLM-4.7-Flash에 연결하는 TurboWarp 채팅 확장으로, 기본 API Key가 내장되어 즉시 사용할 수 있습니다. 시스템 프롬프트, 온도 및 최대 응답 길이 설정을 지원하며, 단일 질문 및 다중 연속 대화 블록을 제공합니다. 비샌드박스 모드에서 실행해야 합니다.",
+    "fr": "Une extension de chat TurboWarp qui se connecte au modèle gratuit GLM-4.7-Flash de Zhipu AI, avec une clé API par défaut intégrée, prête à l'emploi. Prend en charge l'invite système, la température et la longueur maximale de réponse, et fournit des blocs de conversation à tour unique et à plusieurs tours. Doit s'exécuter en mode non sandbox.",
+    "es": "Una extensión de chat de TurboWarp que se conecta al modelo gratuito GLM-4.7-Flash de Zhipu AI, con una API Key predeterminada integrada, lista para usar. Admite el mensaje de sistema, la temperatura y la longitud máxima de respuesta, y proporciona bloques de preguntas de una sola ronda y conversación continua de varias rondas. Debe ejecutarse en modo no aislado.",
+    "de": "Eine TurboWarp-Chat-Erweiterung, die mit dem kostenlosen Modell GLM-4.7-Flash von Zhipu AI verbindet, mit integriertem Standard-API-Schlüssel für den sofortigen Einsatz. Unterstützt System-Prompt, Temperatur und maximale Antwortlänge und bietet Blöcke für Einzel- und Mehrfach-Dialoge. Muss im nicht sandboxed-Modus ausgeführt werden.",
+    "ru": "Чат-расширение TurboWarp, подключающееся к бесплатной модели GLM-4.7-Flash от Zhipu AI, со встроенным ключом API по умолчанию для немедленного использования. Поддерживает системный промпт, температуру и максимальную длину ответа, предоставляя блоки одноразовых вопросов и многораундового непрерывного диалога. Должно запускаться в непесочном режиме.",
+    "zh-TW": "接入智譜 AI 免費模型 GLM-4.7-Flash 的 TurboWarp 對話擴展，已內置默認 API Key，開箱即用。支持系統提示詞、溫度與最大回復長度設置，提供單輪提問與多輪連續對話積木。需在非沙盒模式下運行。",
+    "zh-HK": "接入智譜 AI 免費模型 GLM-4.7-Flash 的 TurboWarp 對話擴展，已內置默認 API Key，開箱即用。支持系統提示詞、温度與最大回復長度設置，提供單輪提問與多輪連續對話積木。需在非沙盒模式下運行。",
+    "zh-CN-trad": "接入智譜 AI 免費模型 GLM-4.7-Flash 的 TurboWarp 對話擴展，已內置默認 API Key，開箱即用。支持系統提示詞、溫度與最大回復長度設置，提供單輪提問與多輪連續對話積木。需在非沙盒模式下運行。",
+    "zh-MO": "接入智譜 AI 免費模型 GLM-4.7-Flash 的 TurboWarp 對話擴展，已內置默認 API Key，開箱即用。支持系統提示詞、温度與最大回復長度設置，提供單輪提問與多輪連續對話積木。需在非沙盒模式下運行。"
+  },
+  "updated": "2026-07-28"
+}

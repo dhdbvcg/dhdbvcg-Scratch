@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="/manifest.webmanifest?v=2026072906">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="favicon.ico?v=2026072906">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="util.title">🧩 实用积木合集 使用说明</title>
+  <link rel="stylesheet" href="settings.css?v=2026072906">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(160deg, #0d1b2a 0%, #1b3a5b 40%, #1a5276 100%);
+    color: #e8eef5; line-height: 1.7; min-height: 100vh; padding: 30px 16px 80px;
+  }
+  a.back { display: inline-flex; align-items: center; gap: 5px; color: #5dade2; text-decoration: none;
+    font-size: 13px; font-weight: 600; margin-bottom: 24px; padding: 6px 14px; border-radius: 8px;
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); }
+  a.back:hover { background: rgba(255,255,255,0.14); }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  h1 { font-size: 30px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px; }
+  .sub { opacity: 0.6; font-size: 13px; margin-bottom: 28px; }
+  h2 { font-size: 20px; font-weight: 700; margin: 34px 0 14px; padding-left: 12px;
+    border-left: 4px solid #4C97FF; }
+  h3 { font-size: 15px; font-weight: 700; margin: 18px 0 8px; color: #9ecbff; }
+  p, li { font-size: 14px; opacity: 0.9; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  .box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
+  .warn { border-color: rgba(241,196,15,0.4); background: rgba(241,196,15,0.08); }
+  .warn .tag { color: #f1c40f; font-weight: 700; }
+  .ok { border-color: rgba(46,204,113,0.4); background: rgba(46,204,113,0.08); }
+  .step { font-weight: 700; color: #5dade2; }
+  pre { background: #0c1119; border: 1px solid rgba(255,255,255,0.1); border-radius: 10px;
+    padding: 14px 16px; font-size: 12.5px; line-height: 1.6; overflow-x: auto;
+    font-family: 'Consolas','Menlo',monospace; color: #cfe8ff; margin: 10px 0; white-space: pre; }
+  .chip { display: inline-block; background: rgba(76,151,255,0.18); border: 1px solid rgba(76,151,255,0.35);
+    color: #9ecbff; font-size: 12px; padding: 3px 10px; border-radius: 20px; margin: 3px 4px 3px 0; }
+  .grp { display: flex; flex-wrap: wrap; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 13px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  th { color: #9ecbff; font-weight: 700; }
+  td.code { font-family: 'Consolas','Menlo',monospace; color: #cfe8ff; white-space: nowrap; }
+  .mini { font-size: 12px; opacity: 0.65; }
+
+  @media (max-width: 640px) {
+    body { padding: 22px 12px 60px; }
+    h1 { font-size: 25px; }
+    h2 { font-size: 18px; }
+    pre { font-size: 11.5px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aclass="back" href="extensions/dhdbvcgextensions/" data-i18n="util.1">← 返回扩展库</a>
+
+  <h1 data-i18n="util.h1">🧩 实用积木合集 使用说明</h1>
+  <divclass="sub" data-i18n="util.2">TurboWarp 扩展 · id: utilitypack · 必须由「非沙盒」加载</div>
+
+  <!-- ============ 加载方式 ============ -->
+  <h2 data-i18n="util.3">一、加载方式</h2>
+  <div class="box ok">
+    <p data-i18n="util.4" data-i18n-html="1"><span class="step">方式 1（最稳，推荐）</span>：打开 TurboWarp 编辑器 → 添加扩展 → 自定义扩展 →
+    选「粘贴代码」→ 粘入 <code>loopcontrol.js</code> 全部内容 →
+    <b>务必勾选 "Run extension without sandbox"</b> → 加载。</p>
+    <pstyle="margin-top:8px" data-i18n="util.5" data-i18n-html="1"><span class="step">方式 2（URL）</span>：在浏览器打开<br>
+    <code>https://turbowarp.org/editor?extension=http://localhost:8000/loopcontrol.js</code><br>
+    同样需勾选「非沙盒」。</p>
+  </div>
+  <pclass="mini" data-i18n="util.6" data-i18n-html="1">⚠ 本扩展在顶部会校验 <code>Scratch.extensions.unsandboxed</code>，未勾选非沙盒会直接报错拒绝加载——这是为访问运行时（关闭编译器 / 拦截自带循环）所必需。</p>
+
+  <!-- ============ 重要限制 ============ -->
+  <h2 data-i18n="util.7">二、⚠️ 最重要：自带循环的 break / continue 限制</h2>
+  <div class="box warn">
+    <p data-i18n="util.8" data-i18n-html="1"><span class="tag">架构限制</span> TurboWarp <b>默认开启 JIT 编译器</b>，会把 Scratch 自带的
+    <code>重复执行</code> / <code>重复 N 次</code> / <code>重复直到</code> / <code>重复当</code>
+    <b>编译成原生 JS 的 while 循环</b>，运行时不经过任何积木函数表。因此：</p>
+    <ul>
+      <li data-i18n="util.9" data-i18n-html="1">在<b>默认编译模式</b>下，把 <code>终止循环</code> / <code>继续循环</code> 直接塞进<b>自带</b>循环里
+      <b>不会生效</b>——这是 TurboWarp 对所有第三方扩展的固有限制，不是 bug。</li>
+    </ul>
+  </div>
+  <p data-i18n="util.10" data-i18n-html="1">想让自带循环也能 break / continue，<b>两条路任选其一</b>：</p>
+  <div class="box">
+    <p data-i18n="util.11" data-i18n-html="1"><span class="step">路径 A（编译模式也能用，零性能损失，推荐先试）</span></p>
+    <p data-i18n="util.12" data-i18n-html="1">把自带循环改写成带我们探针的条件循环，<code>终止循环</code> 立刻生效：</p>
+    <pre>重复执行直到 &lt;循环应终止？&gt;     ← 内置积木，条件换成我们的探针
+  如果 &lt;碰到 [边缘]&gt; 那么
+    终止循环                    ← 置标志，下轮条件变 true，循环自动退出
+  结束
+  移动 (10) 步</pre>
+    <pclass="mini" data-i18n="util.13" data-i18n-html="1">提示：<code>循环应终止？</code> 读取一次后自动清标志，不会串到后面的循环。</p>
+    <pstyle="margin-top:12px" data-i18n="util.14" data-i18n-html="1"><span class="step">路径 B（真正无缝拖放，代价：项目变慢）</span></p>
+    <p data-i18n="util.15" data-i18n-html="1">先点一下 <code>关闭编译器（启用无缝循环）</code>，再像你想要的那样直接拖放：</p>
+    <pre>重复执行 (10) 次            ← 字面就是 Scratch 自带积木
+  如果 &lt;碰到 [边缘]&gt; 那么 终止循环 结束
+  移动 (10) 步</pre>
+    <pclass="mini" data-i18n="util.16" data-i18n-html="1">关闭编译器后脚本改走解释器，扩展的拦截器对自带循环无缝生效。做完点
+    <code>开启编译器（恢复加速）</code> 恢复速度。</p>
+  </div>
+  <pclass="mini" data-i18n="util.17" data-i18n-html="1">💡 不论哪种模式，<b>用本扩展自带的循环积木</b>（重复 N 次 / 直到 / 步长 / 无限 / 遍历列表）都<b>始终无缝</b> break/continue，且嵌套层级完全正确——这是首选方案。</p>
+
+  <!-- ============ ① 循环控制 ============ -->
+  <h2 data-i18n="util.18">三、① 循环控制</h2>
+  <h3 data-i18n="util.19">循环积木（C 形，无缝支持 break / continue）</h3>
+  <div class="grp">
+    <span class="chip">重复 [N] 次</span>
+    <span class="chip">重复执行直到 &lt;条件&gt;</span>
+    <span class="chip">从 [起] 到 [止] 步长 [步] 重复</span>
+    <span class="chip">无限重复执行</span>
+    <span class="chip">遍历列表 [LIST]</span>
+  </div>
+  <h3 data-i18n="util.20">控制 / 探针 / 工具</h3>
+  <div class="grp">
+    <span class="chip">终止循环（break）</span>
+    <span class="chip">继续循环（continue）</span>
+    <span class="chip">可继续？</span>
+    <span class="chip">循环应终止？</span>
+    <span class="chip">重置循环</span>
+    <span class="chip">关闭编译器（启用无缝循环）</span>
+    <span class="chip">开启编译器（恢复加速）</span>
+    <span class="chip">当前循环次数</span>
+    <span class="chip">当前循环值/项</span>
+  </div>
+  <ul>
+    <li data-i18n="util.21" data-i18n-html="1"><b>终止循环</b>：本轮循环体跑完后跳出最内层循环。</li>
+    <li data-i18n="util.22" data-i18n-html="1"><b>继续循环</b>：标记本轮"不可继续"；需配合 <code>如果 &lt;可继续？&gt; 那么</code> 包裹想跳过的主体（逐轮自动重置）。</li>
+    <li data-i18n="util.23" data-i18n-html="1"><b>当前循环值/项</b>：步长循环返回当前计数值；遍历列表返回当前项；其余循环返回当前轮序号。</li>
+    <li data-i18n="util.24" data-i18n-html="1">支持<b>嵌套循环</b>，break / continue 只作用于<b>最内层</b>。</li>
+  </ul>
+
+  <h3 data-i18n="util.25">示例：break（终止循环）</h3>
+  <pre>[当绿旗被点击]
+关闭编译器（启用无缝循环）      ← 想要自带循环无缝 break 时再点
+重复执行 (10) 次                ← 也可换成我们的「重复 N 次」
+  如果 &lt;碰到 [边缘]&gt; 那么
+    终止循环                    ← 本轮结束后跳出
+  结束
+  移动 (10) 步</pre>
+
+  <h3 data-i18n="util.26">示例：continue（继续循环）</h3>
+  <pre>重复 (10) 次
+  继续循环                      ← 标记本轮不可继续
+  如果 &lt;可继续？&gt; 那么
+    说 [这段被跳过]              ← cont=true，不执行
+  结束
+  移动 (5) 步                   ← 不在「如果」里，仍执行</pre>
+
+  <h3 data-i18n="util.27">示例：步长循环 + continue</h3>
+  <pre>从 (1) 到 (20) 步长 (2) 重复
+  如果 &lt;(当前循环值) &gt; (10)&gt; 那么
+    继续循环
+  结束
+  如果 &lt;可继续？&gt; 那么
+    说 (当前循环值)              ← 只输出 1, 3, 5, 7, 9
+  结束</pre>
+
+  <h3 data-i18n="util.28">示例：遍历列表</h3>
+  <pre>遍历列表 [我的列表]
+  说 (当前循环值/项)             ← 当前项内容
+  说 (当前循环次数)             ← 当前索引（从 1 开始）</pre>
+
+  <!-- ============ ② 数学 ============ -->
+  <h2 data-i18n="util.29">四、② 数学运算</h2>
+  <table>
+    <tr><th data-i18n="util.30">积木</th><th data-i18n="util.31">说明</th></tr>
+    <tr><td class="code">限制 [V] 在 [MIN]~[MAX]</td><td data-i18n="util.32">clamp，把值夹在范围内</td></tr>
+    <tr><td class="code">[A] 真取模 [B]</td><td data-i18n="util.33">欧几里得取模，负数也正确（结果符号同除数）</td></tr>
+    <tr><td class="code">映射 [V] 从 [INMIN]~[INMAX] 到 [OUTMIN]~[OUTMAX]</td><td data-i18n="util.34">线性映射，如 0~100 → 0~1</td></tr>
+    <tr><td class="code">[V] 的符号</td><td data-i18n="util.35">返回 -1 / 0 / 1</td></tr>
+    <tr><td class="code">[BASE] 的 [EXP] 次幂</td><td data-i18n="util.36">Math.pow</td></tr>
+    <tr><td class="code">随机 [MIN]~[MAX] 步长 [STEP]</td><td data-i18n="util.37">按步长出随机数，如 0~10 步长 2 → 0/2/4/6/8/10</td></tr>
+    <tr><td class="code">[DEG] 度转弧度 / [RAD] 弧度转度</td><td data-i18n="util.38">角度与弧度互转</td></tr>
+  </table>
+
+  <!-- ============ ③ 文本 ============ -->
+  <h2 data-i18n="util.39">五、③ 文本工具</h2>
+  <table>
+    <tr><th data-i18n="util.40">积木</th><th data-i18n="util.41">说明</th></tr>
+    <tr><td class="code">把 [TEXT] 中 [OLD] 替换为 [NEW]</td><td data-i18n="util.42">全局替换子串</td></tr>
+    <tr><td class="code">去除 [TEXT] 首尾空白</td><td data-i18n="util.43">trim</td></tr>
+    <tr><td class="code">[TEXT] 转大写 / 转小写</td><td data-i18n="util.44">大小写转换</td></tr>
+    <tr><td class="code">反转 [TEXT]</td><td data-i18n="util.45">字符串反转</td></tr>
+    <tr><td class="code">重复 [TEXT] [N] 次</td><td data-i18n="util.46">拼接重复</td></tr>
+    <tr><td class="code">左侧填充 [TEXT] 到 [N] 位用 [CHAR]</td><td data-i18n="util.47">左补字符，如 42 → 00042</td></tr>
+  </table>
+
+  <!-- ============ ④ 逻辑 ============ -->
+  <h2 data-i18n="util.48">六、④ 逻辑流程</h2>
+  <table>
+    <tr><th data-i18n="util.49">积木</th><th data-i18n="util.50">说明</th></tr>
+    <tr><td class="code">&lt;条件&gt; ? [A] : [B]</td><td data-i18n="util.51">三目（如果…否则）报告器，条件真返回 A，否则 B</td></tr>
+    <tr><td class="code">[V] 为空？</td><td data-i18n="util.52">空串 / 空数组 / 空值都判 true</td></tr>
+  </table>
+
+  <!-- ============ 常见问题 ============ -->
+  <h2 data-i18n="util.53">七、常见问题</h2>
+  <div class="box">
+    <p data-i18n="util.54" data-i18n-html="1"><b>Q：为什么我往自带「重复执行 N 次」里塞了「终止循环」却没反应？</b><br>
+    A：默认编译模式下编译器把自带循环内联了，扩展插不上手。请改用「路径 A」（改写成
+    <code>重复执行直到 &lt;循环应终止？&gt;</code>）或「路径 B」（先点「关闭编译器」）。</p>
+    <pstyle="margin-top:10px" data-i18n="util.55" data-i18n-html="1"><b>Q：continue 真的中断了本轮吗？</b><br>
+    A：TurboWarp 平台对所有循环都限制"无法中途掐断"，所以 <code>继续循环</code> 靠
+    <code>&lt;可继续？&gt;</code> 标记、由你用 <code>如果</code> 包裹主体来实现"跳过"——这是平台硬限制。</p>
+    <pstyle="margin-top:10px" data-i18n="util.56" data-i18n-html="1"><b>Q：混合嵌套（自定义套自带 / 自带套自定义）break 不准？</b><br>
+    A：复杂嵌套请统一用本扩展自带的循环积木，层级判断最可靠。</p>
+  </div>
+
+  <pclass="mini" style="margin-top:30px; text-align:center;" data-i18n="util.57">— 实用积木合集 · 非沙盒扩展 · 持续更新 —</p>
+</div>
+  <script src="settings.js?v=2026072911"></script>
+  <script src="util-i18n.js?v=2026072911"></script>
+
+</body>
+</html>

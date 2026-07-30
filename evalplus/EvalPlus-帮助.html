@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="/manifest.webmanifest?v=2026072906">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="favicon.ico?v=2026072906">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="eval.title">⚡ EvalPlus 增强求值 · 使用说明</title>
+  <link rel="stylesheet" href="settings.css?v=2026072906">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    background: linear-gradient(160deg, #0d1b2a 0%, #1b3a5b 40%, #1a5276 100%);
+    color: #eaf2f8; min-height: 100vh; padding: 40px 20px 60px;
+  }
+  .wrap { max-width: 840px; margin: 0 auto; }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 16px; border-radius: 8px; text-decoration: none;
+    background: rgba(255,255,255,0.1); color: #fff;
+    border: 1px solid rgba(255,255,255,0.15); font-size: 13px; font-weight: 600;
+    transition: all .25s; margin-bottom: 26px;
+  }
+  .back:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+  h1 { font-size: 32px; font-weight: 800; letter-spacing: 1px; margin-bottom: 6px;
+    text-shadow: 0 2px 30px rgba(121,85,149,0.5); }
+  .sub { opacity: .65; font-size: 14px; margin-bottom: 30px; }
+  .card {
+    background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 16px; padding: 24px 26px; margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+  }
+  .card h2 { font-size: 18px; margin-bottom: 14px; display: flex; align-items: center; gap: 8px; color: #c9a6e6; }
+  .card p, .card li { font-size: 14px; line-height: 1.8; opacity: .9; }
+  .card ul { padding-left: 20px; }
+  .card li { margin-bottom: 6px; }
+  code, .mono {
+    font-family: 'Consolas','Menlo',monospace; background: rgba(0,0,0,0.3);
+    padding: 2px 7px; border-radius: 5px; font-size: 13px; color: #d7bdf0;
+  }
+  .warn { border-left: 3px solid #f1c40f; background: rgba(241,196,15,0.08); }
+  .danger { border-left: 3px solid #e74c3c; background: rgba(231,76,60,0.08); }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+  th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+  th { color: #c9a6e6; font-weight: 700; }
+  td .blk { color: #d7bdf0; font-family: 'Consolas','Menlo',monospace; }
+  .footer { text-align: center; opacity: .5; font-size: 12px; margin-top: 30px; }
+
+  @media (max-width: 640px) {
+    body { padding: 24px 14px 40px; }
+    h1 { font-size: 26px; }
+    .card { padding: 18px 18px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aclass="back" href="extensions/dhdbvcgextensions/" data-i18n="eval.1">← 返回扩展合集</a>
+
+  <h1 data-i18n="eval.h1">⚡ EvalPlus 增强求值（汉化版）</h1>
+  <divclass="sub" data-i18n="eval.2">在 TurboWarp 中执行 JavaScript 与操作 DOM 的扩展 · 使用说明</div>
+
+  <div class="card warn">
+    <h2 data-i18n="eval.3">⚠️ 安全提示（必读）</h2>
+    <ul>
+      <li data-i18n="eval.4" data-i18n-html="1"><strong>必须在非沙盒模式下运行</strong>：本扩展会真正执行你传入的 JavaScript，加载时务必勾选"在沙盒外运行"。</li>
+      <li data-i18n="eval.5" data-i18n-html="1"><strong>能力很强，请只运行自己写的代码</strong>：<code>eval</code> 可以访问页面几乎所有能力，切勿粘贴来源不明的代码。</li>
+      <li data-i18n="eval.6" data-i18n-html="1"><strong>可用开关控制</strong>：通过"启用求值 / 禁用求值"积木可随时关闭执行能力。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="eval.7">🚀 如何加载到 TurboWarp</h2>
+    <ul>
+      <li data-i18n="eval.8" data-i18n-html="1">打开 <a class="mono" href="https://turbowarp.org" target="_blank" rel="noopener" style="color:#c9a6e6">turbowarp.org</a> 编辑器。</li>
+      <li data-i18n="eval.9" data-i18n-html="1">右上角菜单 → <code>扩展</code> → 拖到页面底部点击"加载扩展"。</li>
+      <li data-i18n="eval.10" data-i18n-html="1">选择本地的 <span class="mono">EvalPlus.js</span>，加载时<strong>勾选"在沙盒外运行"</strong>。</li>
+      <li data-i18n="eval.11">扩展出现后，在积木栏即可看到以下各类积木。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="eval.12">🧩 积木一览</h2>
+    <table>
+      <tr><th data-i18n="eval.13">积木</th><th data-i18n="eval.14">类型</th><th data-i18n="eval.15">说明</th></tr>
+      <tr><td class="blk">执行 [CODE]</td><td data-i18n="eval.16">命令</td><td data-i18n="eval.17">执行一段 JS 代码（不返回值）。</td></tr>
+      <tr><td class="blk">执行 [CODE]</td><td data-i18n="eval.18">布尔</td><td data-i18n="eval.19">执行 JS 并把结果当作真/假。</td></tr>
+      <tr><td class="blk">执行 [CODE]</td><td data-i18n="eval.20">报告</td><td data-i18n="eval.21">执行 JS 并报告返回值（如算式结果、字符串）。</td></tr>
+      <tr><td class="blk">执行 [CODE] 并获取控制台输出</td><td data-i18n="eval.22">报告</td><td data-i18n="eval.23" data-i18n-html="1">执行 JS 并把 <code>console.log</code> 的内容作为文本返回。</td></tr>
+      <tr><td class="blk">过滤执行 [CODE]</td><td data-i18n="eval.24">命令/布尔/报告</td><td data-i18n="eval.25">只允许字母数字与常见符号，拦截特殊字符，更安全。</td></tr>
+      <tr><td class="blk">启用求值 / 禁用求值</td><td data-i18n="eval.26">命令</td><td data-i18n="eval.27">全局开关，关闭后所有执行类积木失效。</td></tr>
+      <tr><td class="blk">按 ID [ID] 获取元素</td><td data-i18n="eval.28">报告</td><td data-i18n="eval.29">返回页面中该 ID 元素的 HTML。</td></tr>
+      <tr><td class="blk">列出所有类型为 [TYPE] 的标签</td><td data-i18n="eval.30">报告</td><td data-i18n="eval.31" data-i18n-html="1">如填 <code>script</code> 列出所有脚本标签的 ID（JSON）。</td></tr>
+      <tr><td class="blk">添加 ID 为 [ID] 的脚本标签</td><td data-i18n="eval.32">命令</td><td data-i18n="eval.33" data-i18n-html="1">新建一个空 &lt;script&gt; 标签。</td></tr>
+      <tr><td class="blk">添加 ID 为 [ID] 且来源为 [SRC] 的脚本标签</td><td data-i18n="eval.34">命令</td><td data-i18n="eval.35">从指定网址加载脚本。</td></tr>
+      <tr><td class="blk">删除 ID 为 [ID] 的脚本标签</td><td data-i18n="eval.36">命令</td><td data-i18n="eval.37">移除指定脚本标签。</td></tr>
+      <tr><td class="blk">将脚本标签 [ID] 中的脚本设为 [SCRIPT]</td><td data-i18n="eval.38">命令</td><td data-i18n="eval.39">写入/替换该脚本标签内的代码。</td></tr>
+      <tr><td class="blk">刷新 ID 为 [ID] 的脚本标签</td><td data-i18n="eval.40">命令</td><td data-i18n="eval.41">重新加载该脚本标签。</td></tr>
+      <tr><td class="blk">添加 ID 为 [ID] 且样式为 [STYLE] 的样式标签</td><td data-i18n="eval.42">命令</td><td data-i18n="eval.43">注入一段 CSS 样式。</td></tr>
+      <tr><td class="blk">添加 ID 为 [ID] 且来源为 [SRC] 的样式标签</td><td data-i18n="eval.44">命令</td><td data-i18n="eval.45">从指定网址加载样式表。</td></tr>
+      <tr><td class="blk">删除 ID 为 [ID] 的样式标签</td><td data-i18n="eval.46">命令</td><td data-i18n="eval.47">移除指定样式标签。</td></tr>
+      <tr><td class="blk">打开使用说明</td><td data-i18n="eval.48">命令</td><td data-i18n="eval.49">在新标签页打开本说明页。</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2 data-i18n="eval.50">💡 示例用法</h2>
+    <ul>
+      <li data-i18n="eval.51" data-i18n-html="1">用<strong>报告</strong>型"执行 [CODE]"做数学运算：<code>1 + 2 * 3</code> 返回 7。</li>
+      <li data-i18n="eval.52" data-i18n-html="1">用"执行 [CODE] 并获取控制台输出"运行 <code>console.log('hi')</code> 并拿到文本。</li>
+      <li data-i18n="eval.53" data-i18n-html="1">用"添加 ID 为 [ID] 且样式为 [STYLE] 的样式标签"动态换肤：<code>body { background: red; }</code>。</li>
+      <li data-i18n="eval.54" data-i18n-html="1">不确定代码是否安全时，用<strong>过滤执行</strong>或先"禁用求值"再调试。</li>
+    </ul>
+  </div>
+
+  <div class="card danger">
+    <h2 data-i18n="eval.55">🔒 注意事项</h2>
+    <ul>
+      <li data-i18n="eval.56">本扩展会真正执行 JS，请勿在公开/shared 项目里开放给用户任意输入。</li>
+      <li data-i18n="eval.57">非沙盒下可访问页面 DOM 与网络，注意不要把私密信息暴露在脚本里。</li>
+      <li data-i18n="eval.58">若执行后页面异常，可刷新编辑器并重新加载扩展。</li>
+    </ul>
+  </div>
+
+  <divclass="footer" data-i18n="eval.59">本说明页为独立文件，与扩展合集画廊分离</div>
+</div>
+  <script src="settings.js?v=2026072911"></script>
+  <script src="eval-i18n.js?v=2026072911"></script>
+
+</body>
+</html>
